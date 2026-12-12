@@ -1,0 +1,48 @@
+name: CI
+
+permissions: {}
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+# Third-party actions are pinned to commits; the comment gives the tag each commit was resolved from.
+jobs:
+  test:
+    name: Manifest and types
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@9c091bb21b7c1c1d1991bb908d89e4e9dddfe3e0 # v7.0.0
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4.4.0
+        with:
+          node-version: 24
+          cache: npm
+      - run: npm ci
+      - run: npm run typecheck
+      - run: npm test
+      - run: npm audit --audit-level=high
+
+  live:
+    name: Elysium mainnet (read-only)
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@9c091bb21b7c1c1d1991bb908d89e4e9dddfe3e0 # v7.0.0
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4.4.0
+        with:
+          node-version: 24
+          cache: npm
+      - run: npm ci
+      - run: npm run test:live
+      - run: node examples/identify.ts 0x896F6351482b63c566e252bddae846A49DAbC03C
+      - run: node examples/quote.ts 0x9e4a395653EA274B83A8b438Cc0aa222B0aC55F7
+      - run: node examples/metadata.ts 0x9e4a395653EA274B83A8b438Cc0aa222B0aC55F7
+      - run: node examples/watch-trades.ts

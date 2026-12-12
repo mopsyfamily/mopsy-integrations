@@ -1,0 +1,96 @@
+{
+  "chain": {
+    "name": "Elysium",
+    "chainId": 99901,
+    "nativeCurrency": "HYPE",
+    "rpc": "https://rpc.elysium.kinetiq.xyz",
+    "explorer": "https://elysium.kinetiq.xyz"
+  },
+  "startBlock": 18384255,
+  "firstLaunchBlock": 19216147,
+  "contracts": {
+    "FairLaunchFactory": {
+      "address": "0xfB8DE533F6cc442803ff9C37187fc03cB15e07FF",
+      "deployBlock": 18384266,
+      "abi": "abis/FairLaunchFactory.json",
+      "codehash": "0xf9d6579f21518940ae924e57fb7f04d4ed11483cd0ce230380cc3d4f246fc0fa"
+    },
+    "BondingCurve": {
+      "address": "0x82Dfaf0230C7519cC3E956A77B1E43a252F35Af6",
+      "deployBlock": 18384266,
+      "abi": "abis/BondingCurve.json"
+    },
+    "FairLaunchHook": {
+      "address": "0x957ce558D0A73CfbbDF928f1f75EFA45b303a0Cc",
+      "deployBlock": 18384260,
+      "abi": "abis/FairLaunchHook.json",
+      "codehash": "0x78d18f896b1482eb30ce202bd71b9e0cdfa29ab8ffe5786ebba5ef905dcf691f"
+    },
+    "ProtocolLPLocker": {
+      "address": "0x7f2a563Cfc263EFC5e8dF416F4782544E5445231",
+      "deployBlock": 18384266,
+      "abi": "abis/ProtocolLPLocker.json"
+    },
+    "VestingVault": {
+      "address": "0x8B13421b6312C43Ba018fddFc3f0e779CA5Fc751",
+      "deployBlock": 18384266,
+      "abi": "abis/VestingVault.json"
+    },
+    "SocialFeeVault": {
+      "address": "0x501DF02868F7264c6f7Bd15c3BDBdd3ed64dB7F7",
+      "deployBlock": 18384255,
+      "abi": "abis/SocialFeeVault.json"
+    },
+    "ProtocolFeeVault": {
+      "address": "0x2c354090d175b35871d32545E629306D95240E7b",
+      "deployBlock": 15923179,
+      "abi": "abis/ProtocolFeeVault.json"
+    },
+    "LaunchToken": {
+      "address": null,
+      "note": "One per launch, deployed by FairLaunchFactory; find them in Launched events",
+      "abi": "abis/LaunchToken.json"
+    }
+  },
+  "external": {
+    "WHYPE": "0xbA876237B0F021A6c6D852d6c26E107997cC5E81",
+    "PoolManager": "0xE2e105d3F7209A9DA11f83cCf3E7398a753823F1",
+    "PositionManager": "0x1d1C51b9d07fD27d36412A2b66CC23D19Eb3E518",
+    "StateView": "0x27eD73aE0652fdCf71d6793412A7525f32bE9dfE",
+    "V4Quoter": "0x379F556c5a748BD7Cc9baF0F7A344094Ac1814f5",
+    "UniversalRouter": "0x1B341FDD55d56F8E08409A2C25DDFad93Eb03C1a",
+    "Permit2": "0x000000000022D473030F116dDEE9F6B43aC78BA3"
+  },
+  "roles": {
+    "owner": "0x13734839c1EBbBe483cF725328517C3613260218",
+    "guardian": "0xe6F196fB4f618eB9F951c9E60Edf8662c2Ead843"
+  },
+  "pool": {
+    "lpFeePips": 10000,
+    "tickSpacing": 200,
+    "hooks": "0x957ce558D0A73CfbbDF928f1f75EFA45b303a0Cc",
+    "quote": "WHYPE"
+  },
+  "fees": {
+    "tradingFeeTiersBps": [
+      100,
+      200,
+      300,
+      500
+    ],
+    "protocolFeeBpsOfTrade": 40
+  },
+  "bonding": {
+    "supply": "1000000000000000000000000000",
+    "states": {
+      "1": "trading",
+      "2": "graduation pending",
+      "3": "graduated"
+    }
+  },
+  "testLaunches": {
+    "note": "Internal test launches, hidden from mopsy.family discovery",
+    "TIDE": "0x896F6351482b63c566e252bddae846A49DAbC03C",
+    "QAD": "0x9e4a395653EA274B83A8b438Cc0aa222B0aC55F7"
+  }
+}

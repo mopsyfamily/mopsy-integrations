@@ -1,0 +1,21 @@
+{
+  "name": "mopsy-integrations",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Verified ABIs, addresses, event topics, guides and examples for integrating MOPSY V2 on Elysium.",
+  "type": "module",
+  "scripts": {
+    "events": "node scripts/events.ts",
+    "typecheck": "tsc --noEmit",
+    "test": "node --test test/manifest.test.ts",
+    "test:live": "node --test test/live.test.ts"
+  },
+  "devDependencies": {
+    "@types/node": "^24.19.5",
+    "typescript": "~5.9",
+    "viem": "^2.58.13"
+  },
+  "engines": {
+    "node": ">=22.18"
+  }
+}
