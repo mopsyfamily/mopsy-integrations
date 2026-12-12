@@ -155,7 +155,7 @@ Logo: the MOPSY ripple mark, white on dark. Files in [`brand/`](../brand):
 
 Colours: background `#050506`, mark white `#ffffff` with a light silver sheen (`#e2e5ea`), wordmark `#efe9e1`.
 
-The contracts and the app are open source in [mopsy-fairlaunch](https://github.com/mopsyfamily/mopsy-fairlaunch).
+The contracts and the app are public in [mopsy-fairlaunch](https://github.com/mopsyfamily/mopsy-fairlaunch).
 Everything needed for indexing is on chain and in this repository.
 
 ## Existing launches
