@@ -484,5 +484,46 @@
       "address indexed to",
       "uint256 value"
     ]
+  },
+  {
+    "contract": "TokenLocker",
+    "emitter": null,
+    "event": "LockCreated",
+    "signature": "LockCreated(uint256,address,address,address,address,uint256,uint40,uint40,uint40)",
+    "topic0": "0xfd1045bb510e7360e403d44947ad1049e4c2b81dafc5276325bc2a378c50491e",
+    "fields": [
+      "uint256 indexed id",
+      "address indexed token",
+      "address indexed beneficiary",
+      "address lock",
+      "address creator",
+      "uint256 amount",
+      "uint40 start",
+      "uint40 cliff",
+      "uint40 end"
+    ]
+  },
+  {
+    "contract": "TokenLock",
+    "emitter": null,
+    "event": "Claimed",
+    "signature": "Claimed(address,uint256)",
+    "topic0": "0xd8138f8a3f377c5259ca548e70e4c2de94f129f5a11036a15b69513cba2b426a",
+    "fields": [
+      "address indexed beneficiary",
+      "uint256 amount"
+    ]
+  },
+  {
+    "contract": "TokenLock",
+    "emitter": null,
+    "event": "Forwarded",
+    "signature": "Forwarded(address,address,uint256)",
+    "topic0": "0x0571d85fc9cce8d2ebf18e983becef6cc884e37503f377f9b6383d65850f96d2",
+    "fields": [
+      "address indexed asset",
+      "address indexed beneficiary",
+      "uint256 amount"
+    ]
   }
 ]

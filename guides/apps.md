@@ -28,6 +28,23 @@ creator, and can't be changed.
 | Unlockable now | `releasable(id)` |
 | Release | `release(id)`. Anyone may call it; the tokens always go to the beneficiary |
 
+### Standalone locks (pending deployment)
+
+TokenLocker is **not deployed yet**: it has no address, and nothing below can be read on chain until it is. Its ABI
+and events are in this repository so apps can prepare. Once live, anyone can lock or vest any ERC-20 with it, MOPSY
+launch tokens included, before or after a launch, for any beneficiary, for up to 1,460 days. It has no owner and no
+fee. Each lock is its own contract (an EIP-1167 clone); the locked token leaves it only through the beneficiary's
+`claim`.
+
+| | Call |
+|---|---|
+| Find a wallet's locks | `locksOfBeneficiary(wallet)` or `locksOfCreator(wallet)`, or `LockCreated` events filtered on the indexed `beneficiary` |
+| Find a token's locks | `locksOfToken(token)`, or `LockCreated` filtered on the indexed `token` |
+| Read one | `getLock(id)`: lock contract, token, creator, beneficiary, start, cliff, end, total, claimed |
+| Claimable now | `claimable()` on the lock contract |
+| Claim | `claim()` on the lock contract, from the beneficiary |
+| Holder rewards earned while locked | `claimRewards()` on the lock contract: the launch token's WHYPE rewards, forwarded to the beneficiary |
+
 ## Holder rewards
 
 A launch can send part of its trading fees to its holders, in WHYPE, streamed over an hour. The token contract keeps

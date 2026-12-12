@@ -50,6 +50,18 @@
       "address": null,
       "note": "One per launch, deployed by FairLaunchFactory; find them in Launched events",
       "abi": "abis/LaunchToken.json"
+    },
+    "TokenLocker": {
+      "address": null,
+      "status": "pending deployment",
+      "note": "Standalone token locks and vesting for any ERC-20. Not deployed yet: no address until it is",
+      "abi": "abis/TokenLocker.json"
+    },
+    "TokenLock": {
+      "address": null,
+      "status": "pending deployment",
+      "note": "One per lock, an EIP-1167 clone created by TokenLocker; find them in LockCreated events",
+      "abi": "abis/TokenLock.json"
     }
   },
   "external": {
