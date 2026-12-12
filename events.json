@@ -487,7 +487,7 @@
   },
   {
     "contract": "TokenLocker",
-    "emitter": null,
+    "emitter": "0x4189914ddb43e4C8377742aBF400ff7F2818C321",
     "event": "LockCreated",
     "signature": "LockCreated(uint256,address,address,address,address,uint256,uint40,uint40,uint40)",
     "topic0": "0xfd1045bb510e7360e403d44947ad1049e4c2b81dafc5276325bc2a378c50491e",

@@ -50,8 +50,8 @@ view function in each ABI answers at its address.
 | SocialFeeVault | [`0x501DF02868F7264c6f7Bd15c3BDBdd3ed64dB7F7`](https://elysium.kinetiq.xyz/address/0x501DF02868F7264c6f7Bd15c3BDBdd3ed64dB7F7) | Fees owed to GitHub accounts |
 | ProtocolFeeVault | [`0x2c354090d175b35871d32545E629306D95240E7b`](https://elysium.kinetiq.xyz/address/0x2c354090d175b35871d32545E629306D95240E7b) | Forwards the protocol's fee share |
 | LaunchToken | one per launch | Fixed-supply ERC-20 with holder rewards; addresses come from `Launched` events |
-| TokenLocker | **pending deployment**, no address yet | Standalone locks and vesting for any ERC-20. ABI and events are here for review; it is not live |
-| TokenLock | one per lock, once deployed | EIP-1167 clone holding one lock; addresses come from `LockCreated` events |
+| TokenLocker | [`0x4189914ddb43e4C8377742aBF400ff7F2818C321`](https://elysium.kinetiq.xyz/address/0x4189914ddb43e4C8377742aBF400ff7F2818C321) | Standalone locks and vesting for any ERC-20, from block 23,535,503 |
+| TokenLock | one per lock | EIP-1167 clone of [`0xBfCF095aad821AFdD390a245e1da07a6E034211C`](https://elysium.kinetiq.xyz/address/0xBfCF095aad821AFdD390a245e1da07a6E034211C) holding one lock; addresses come from `LockCreated` events |
 
 Launches are quoted in WHYPE `0xbA876237B0F021A6c6D852d6c26E107997cC5E81`. Start indexing at block 18,384,255;
 the first launch is in block 19,216,147.

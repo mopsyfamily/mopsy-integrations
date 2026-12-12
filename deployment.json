@@ -52,15 +52,17 @@
       "abi": "abis/LaunchToken.json"
     },
     "TokenLocker": {
-      "address": null,
-      "status": "pending deployment",
-      "note": "Standalone token locks and vesting for any ERC-20. Not deployed yet: no address until it is",
-      "abi": "abis/TokenLocker.json"
+      "address": "0x4189914ddb43e4C8377742aBF400ff7F2818C321",
+      "deployBlock": 23535503,
+      "abi": "abis/TokenLocker.json",
+      "codehash": "0x7f574b1c9c7f50ff31c24d7e699de190f97b2c10c5650b30c5b763fdf01733be",
+      "implementation": "0xBfCF095aad821AFdD390a245e1da07a6E034211C",
+      "implementationCodehash": "0x7846d1bdb69eed8c56cbd0c18eb311d9b76ebd41361db6450a6b98b696b023bb",
+      "note": "Standalone token locks and vesting for any ERC-20. The implementation is created in the same transaction"
     },
     "TokenLock": {
       "address": null,
-      "status": "pending deployment",
-      "note": "One per lock, an EIP-1167 clone created by TokenLocker; find them in LockCreated events",
+      "note": "One per lock, an EIP-1167 clone of TokenLocker.implementation(); find them in LockCreated events",
       "abi": "abis/TokenLock.json"
     }
   },
