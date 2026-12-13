@@ -5,7 +5,9 @@ import { toEventSelector, toEventSignature, type AbiEvent } from "viem";
 export function buildEvents() {
   const deployment = JSON.parse(readFileSync(new URL("../deployment.json", import.meta.url), "utf8"));
   const out: Record<string, unknown>[] = [];
-  for (const [contract, c] of Object.entries<{ address: string | null; abi: string }>(deployment.contracts)) {
+  // V3 is not deployed: its contracts carry address null, so their events have emitter null.
+  const contracts = { ...deployment.contracts, ...deployment.v3.contracts };
+  for (const [contract, c] of Object.entries<{ address: string | null; abi: string }>(contracts)) {
     const abi = JSON.parse(readFileSync(new URL(`../${c.abi}`, import.meta.url), "utf8")) as AbiEvent[];
     for (const e of abi.filter((x) => x.type === "event").sort((a, b) => a.name.localeCompare(b.name)))
       out.push({

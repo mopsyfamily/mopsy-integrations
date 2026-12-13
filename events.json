@@ -525,5 +525,285 @@
       "address indexed beneficiary",
       "uint256 amount"
     ]
+  },
+  {
+    "contract": "FairLaunchFactoryV3",
+    "emitter": null,
+    "event": "BondingGraduated",
+    "signature": "BondingGraduated(uint256,uint256,uint128,uint256,uint256)",
+    "topic0": "0xbe88c251a93d215dadbfe3dec67d68cae453c6b9244e41a2b3125ca72de8ec1e",
+    "fields": [
+      "uint256 indexed id",
+      "uint256 positionId",
+      "uint128 liquidity",
+      "uint256 tokens",
+      "uint256 quote"
+    ]
+  },
+  {
+    "contract": "FairLaunchFactoryV3",
+    "emitter": null,
+    "event": "InitialBuy",
+    "signature": "InitialBuy(uint256,address,uint256,uint256,uint256,uint256,uint64)",
+    "topic0": "0xb0545d543bd79fd58f77d6cc3a78e8ffb88163373adf5955f3c478bf068dba37",
+    "fields": [
+      "uint256 indexed launchId",
+      "address indexed creator",
+      "uint256 quoteIn",
+      "uint256 tokensOut",
+      "uint256 locked",
+      "uint256 scheduleId",
+      "uint64 lockUntil"
+    ]
+  },
+  {
+    "contract": "FairLaunchFactoryV3",
+    "emitter": null,
+    "event": "Launched",
+    "signature": "Launched(uint256,address,address,address,bytes32,uint256,uint256,uint256,int24,bool)",
+    "topic0": "0x993dfa6bd8fd740bc503cca5803f79921c73612b55234898e77598617cdd8bc0",
+    "fields": [
+      "uint256 indexed id",
+      "address indexed token",
+      "address indexed creator",
+      "address quote",
+      "bytes32 poolId",
+      "uint256 positionId",
+      "uint256 totalSupply",
+      "uint256 liquidityTokens",
+      "int24 startTick",
+      "bool pureFair"
+    ]
+  },
+  {
+    "contract": "BondingCurveV3",
+    "emitter": null,
+    "event": "Graduated",
+    "signature": "Graduated(address,uint256,uint256,uint256)",
+    "topic0": "0xcb64f2436060c9575db20c5dcf9cdc11657017ee5b0301949f531b3dd7da6b19",
+    "fields": [
+      "address indexed token",
+      "uint256 indexed launchId",
+      "uint256 tokens",
+      "uint256 quote"
+    ]
+  },
+  {
+    "contract": "BondingCurveV3",
+    "emitter": null,
+    "event": "GraduationPending",
+    "signature": "GraduationPending(address,bytes)",
+    "topic0": "0xc2d491e543c4c0c651c4fc86e4fc3f6356409035dc3e6d8849d22b55f67eefcd",
+    "fields": [
+      "address indexed token",
+      "bytes reason"
+    ]
+  },
+  {
+    "contract": "BondingCurveV3",
+    "emitter": null,
+    "event": "Opened",
+    "signature": "Opened(address,uint256,uint256,uint256,(uint256,uint256,uint256))",
+    "topic0": "0xe10cb8e1e97ea0c1e6894bbfdb8043f10ad88ddfd0ab6799e1c8da2a8d9c667c",
+    "fields": [
+      "address indexed token",
+      "uint256 indexed launchId",
+      "uint256 supply",
+      "uint256 startMcap",
+      "tuple curve"
+    ]
+  },
+  {
+    "contract": "BondingCurveV3",
+    "emitter": null,
+    "event": "Trade",
+    "signature": "Trade(address,address,bool,uint256,uint256,uint256,uint256,uint256)",
+    "topic0": "0x2c76e7a47fd53e2854856ac3f0a5f3ee40d15cfaa82266357ea9779c486ab9c3",
+    "fields": [
+      "address indexed token",
+      "address indexed trader",
+      "bool isBuy",
+      "uint256 quote",
+      "uint256 tokens",
+      "uint256 fee",
+      "uint256 q",
+      "uint256 t"
+    ]
+  },
+  {
+    "contract": "FairLaunchHookV3",
+    "emitter": null,
+    "event": "FeesDistributed",
+    "signature": "FeesDistributed(bytes32,uint256,uint256,uint256)",
+    "topic0": "0xf1784212d3b3139f8ab9a2337b0f155c0fdf0dee048156e8533c6a1d12bbd089",
+    "fields": [
+      "bytes32 indexed id",
+      "uint256 toRecipient",
+      "uint256 toHolders",
+      "uint256 toShare"
+    ]
+  },
+  {
+    "contract": "FairLaunchHookV3",
+    "emitter": null,
+    "event": "FeeTaken",
+    "signature": "FeeTaken(bytes32,bool,uint256,uint256)",
+    "topic0": "0x6db99c89e7a1431b600f2a091622e384cb8d1dd77acd42d234af103d6d1a24a0",
+    "fields": [
+      "bytes32 indexed id",
+      "bool isBuy",
+      "uint256 amount",
+      "uint256 protocolFee"
+    ]
+  },
+  {
+    "contract": "FairLaunchHookV3",
+    "emitter": null,
+    "event": "PoolRegistered",
+    "signature": "PoolRegistered(bytes32,address,address,uint16,uint16,uint16,uint16,address,address)",
+    "topic0": "0xfadf264ce9dd882e008af45dba125bc7659bd49b88da6b0a80ffc2f40e8b1d7f",
+    "fields": [
+      "bytes32 indexed id",
+      "address indexed launchToken",
+      "address quote",
+      "uint16 buyFeeBps",
+      "uint16 sellFeeBps",
+      "uint16 rewardBps",
+      "uint16 shareBps",
+      "address feeRecipient",
+      "address shareRecipient"
+    ]
+  },
+  {
+    "contract": "FairLaunchHookV3",
+    "emitter": null,
+    "event": "ProtocolFeesSwept",
+    "signature": "ProtocolFeesSwept(uint256)",
+    "topic0": "0xce643ee5bef8191c8f9269e1432c7676cf8a386340a02d63fadc0a659d89c0c0",
+    "fields": [
+      "uint256 amount"
+    ]
+  },
+  {
+    "contract": "SocialFeeVaultV3",
+    "emitter": null,
+    "event": "AttesterCancelled",
+    "signature": "AttesterCancelled(address,address)",
+    "topic0": "0x38b2ccd978ca2810c28a8e5fa3f31cb153d4d71215f799ed89560c03b0cd2c86",
+    "fields": [
+      "address indexed next",
+      "address indexed by"
+    ]
+  },
+  {
+    "contract": "SocialFeeVaultV3",
+    "emitter": null,
+    "event": "AttesterProposed",
+    "signature": "AttesterProposed(address,uint256)",
+    "topic0": "0xb354dcd90d1e67897774eb56a0ad39e71218ed1a2d975f4d77d43784e6cbe550",
+    "fields": [
+      "address indexed next",
+      "uint256 readyAt"
+    ]
+  },
+  {
+    "contract": "SocialFeeVaultV3",
+    "emitter": null,
+    "event": "AttesterSet",
+    "signature": "AttesterSet(address,address)",
+    "topic0": "0xe85ff8d160cb125de0d1f5f6f9d5e7c07c7a872d7d76bd41e3f7073c8da6a22f",
+    "fields": [
+      "address indexed previous",
+      "address indexed next"
+    ]
+  },
+  {
+    "contract": "SocialFeeVaultV3",
+    "emitter": null,
+    "event": "Bound",
+    "signature": "Bound(bytes32,bytes32,uint8,uint64)",
+    "topic0": "0x1bb1c16c8fdacbac4e2ad6919fe0bb758563627b21950544857ce3cf032eff2f",
+    "fields": [
+      "bytes32 indexed poolId",
+      "bytes32 indexed account",
+      "uint8 provider",
+      "uint64 userId"
+    ]
+  },
+  {
+    "contract": "SocialFeeVaultV3",
+    "emitter": null,
+    "event": "Claimed",
+    "signature": "Claimed(bytes32,address,uint256,uint64)",
+    "topic0": "0x559bf6a4e8eeb64aebb0e5c67db63381ab6098bd5247d7e9026e3589fec72d57",
+    "fields": [
+      "bytes32 indexed account",
+      "address indexed to",
+      "uint256 amount",
+      "uint64 nonce"
+    ]
+  },
+  {
+    "contract": "SocialFeeVaultV3",
+    "emitter": null,
+    "event": "ClaimsPausedSet",
+    "signature": "ClaimsPausedSet(bool)",
+    "topic0": "0xd6bb8af017cd91b724e3c1e88d84f98f820154f613206a0e1d75edd3dc53120f",
+    "fields": [
+      "bool paused"
+    ]
+  },
+  {
+    "contract": "SocialFeeVaultV3",
+    "emitter": null,
+    "event": "Credited",
+    "signature": "Credited(bytes32,bytes32,uint256)",
+    "topic0": "0xdd6e458953340009f4f714edd1a01e80a31dd7e1645f1df1898f85845e59d8fd",
+    "fields": [
+      "bytes32 indexed account",
+      "bytes32 indexed poolId",
+      "uint256 amount"
+    ]
+  },
+  {
+    "contract": "SocialFeeVaultV3",
+    "emitter": null,
+    "event": "EIP712DomainChanged",
+    "signature": "EIP712DomainChanged()",
+    "topic0": "0x0a6387c9ea3628b88a633bb4f3b151770f70085117a15f9bf3787cda53f13d31",
+    "fields": []
+  },
+  {
+    "contract": "SocialFeeVaultV3",
+    "emitter": null,
+    "event": "GuardianSet",
+    "signature": "GuardianSet(address,address)",
+    "topic0": "0xc3ce29e3ab42e524b6f6f1b4d3674898d503ee3577a64ac87b555904ebc14138",
+    "fields": [
+      "address indexed previous",
+      "address indexed next"
+    ]
+  },
+  {
+    "contract": "SocialFeeVaultV3",
+    "emitter": null,
+    "event": "OwnershipTransferred",
+    "signature": "OwnershipTransferred(address,address)",
+    "topic0": "0x8be0079c531659141344cd1fd0a4f28419497f9722a3daafe3b4186f6b6457e0",
+    "fields": [
+      "address indexed previousOwner",
+      "address indexed newOwner"
+    ]
+  },
+  {
+    "contract": "SocialFeeVaultV3",
+    "emitter": null,
+    "event": "OwnershipTransferStarted",
+    "signature": "OwnershipTransferStarted(address,address)",
+    "topic0": "0x38d16b8cac22d99fc7c124b9cd0de2d3fa1faef420bfe791d8c362d765e22700",
+    "fields": [
+      "address indexed previousOwner",
+      "address indexed newOwner"
+    ]
   }
 ]
