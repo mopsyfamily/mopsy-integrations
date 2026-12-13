@@ -32,8 +32,8 @@ view function in each ABI answers at its address.
 | | |
 |---|---|
 | [`deployment.json`](deployment.json) | Chain, contract addresses and deploy blocks, Uniswap v4 and Permit2 addresses, pool constants, fee tiers, roles, test launches |
-| [`abis/`](abis) | ABIs of all eight contracts, identical to their source-verified code on the [Elysium explorer](https://elysium.kinetiq.xyz) |
-| [`events.json`](events.json) | All 40 events: emitter, signature, topic0 and fields. Generated from `abis/` by `npm run events` |
+| [`abis/`](abis) | ABIs of the deployed contracts, identical to their source-verified code on the [Elysium explorer](https://elysium.kinetiq.xyz), and of the V3 contracts, which are not deployed yet |
+| [`events.json`](events.json) | All 65 events, V3 included: emitter, signature, topic0 and fields. Generated from `abis/` by `npm run events` |
 | [`guides/`](guides) | How to integrate, by audience |
 | [`examples/`](examples) | Runnable TypeScript that reads mainnet and sends nothing |
 | [`brand/`](brand) | The MOPSY mark and wordmark, SVG and PNG, for listing MOPSY in your product |
@@ -56,6 +56,9 @@ view function in each ABI answers at its address.
 Launches are quoted in WHYPE `0xbA876237B0F021A6c6D852d6c26E107997cC5E81`. Start indexing at block 18,384,255;
 the first launch is in block 19,216,147.
 
+**V3 (TOKEN/MOPSY pairs) is not deployed yet.** Its ABIs, event topics and constants are in `abis/`, `events.json`
+and the `v3` section of `deployment.json`, with every address `null`. See [MOPSY pairs](guides/mopsy-pairs.md).
+
 ## Guides
 
 | Guide | For |
@@ -64,6 +67,7 @@ the first launch is in block 19,216,147.
 | [Aggregators and routers](guides/aggregators.md) | The two venues, the v4 pool key, the hook's fee, fill rules, liquidity |
 | [Trading bots](guides/trading-bots.md) | New-launch detection, curve and pool trading, graduation edge cases |
 | [Wallets and apps](guides/apps.md) | Token pages, token locks, holder rewards, social fee claims |
+| [MOPSY pairs (V3, not deployed yet)](guides/mopsy-pairs.md) | TOKEN/MOPSY launches: detection, MOPSY amounts, curve and pool trading, routes from HYPE and their fees, risks |
 
 ## Examples
 
